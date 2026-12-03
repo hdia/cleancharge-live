@@ -1,10 +1,7 @@
 name: CleanCharge Live Daily Update
 
 on:
-  workflow_dispatch:
-
-  schedule:
-    - cron: '07,37 13-20 * * *'
+  workflow_dispatch:  
 
 permissions:
   contents: write
