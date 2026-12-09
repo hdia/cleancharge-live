@@ -1,0 +1,64 @@
+{
+  "status": "success",
+  "forecast_id": "CCL-20261209",
+  "target_date": "2026-12-09",
+  "evaluation_type": "decision_quality",
+  "location": "Melbourne, Victoria, Australia",
+  "need_kwh": 20.0,
+  "charger_kw": 7.0,
+  "exact_duration_hours": 2.857,
+  "evaluation_window_hours": 3,
+  "forecast_recommended_window": {
+    "start_local": "2026-12-09T12:00:00+11:00",
+    "end_local": "2026-12-09T15:00:00+11:00",
+    "forecast_mean_intensity_g_per_kwh": 405.918,
+    "forecast_expected_emissions_kg": 8.118,
+    "actual_mean_intensity_g_per_kwh": 421.426,
+    "actual_emissions_kg": 8.429
+  },
+  "actual_cleanest_window": {
+    "start_local": "2026-12-09T11:00:00+11:00",
+    "end_local": "2026-12-09T14:00:00+11:00",
+    "mean_intensity_g_per_kwh": 405.471,
+    "emissions_kg": 8.109
+  },
+  "actual_highest_intensity_window": {
+    "start_local": "2026-12-09T02:00:00+11:00",
+    "end_local": "2026-12-09T05:00:00+11:00",
+    "mean_intensity_g_per_kwh": 761.305,
+    "emissions_kg": 15.226
+  },
+  "immediate_charging_baseline": {
+    "start_local": "2026-12-09T00:00:00+11:00",
+    "end_local": "2026-12-09T03:00:00+11:00",
+    "mean_intensity_g_per_kwh": 744.336,
+    "emissions_kg": 14.887
+  },
+  "window_accuracy": {
+    "forecast_start_hour_local": 12.0,
+    "actual_cleanest_start_hour_local": 11.0,
+    "start_time_error_hours": 1.0,
+    "overlap_hours": 2.0,
+    "overlap_percent": 66.67,
+    "exact_window_match": false,
+    "within_one_hour": true,
+    "within_two_hours": true
+  },
+  "environmental_outcome": {
+    "realised_saving_vs_actual_worst_kg": 6.798,
+    "maximum_possible_saving_vs_actual_worst_kg": 7.117,
+    "carbon_savings_capture_percent": 95.52,
+    "carbon_regret_vs_perfect_hindsight_kg": 0.319,
+    "carbon_regret_vs_perfect_hindsight_percent": 3.94,
+    "realised_saving_vs_immediate_kg": 6.458,
+    "perfect_saving_vs_immediate_kg": 6.777,
+    "cleaner_than_immediate_charging": true,
+    "cleaner_than_daily_average": true
+  },
+  "decision_quality": {
+    "grade": "A+",
+    "stars": 5,
+    "label": "Excellent",
+    "explanation": "The published recommendation captured 95.5% of the maximum possible carbon saving, with a 1.0-hour start-time error and 66.7% overlap with the actual cleanest window."
+  }
+}

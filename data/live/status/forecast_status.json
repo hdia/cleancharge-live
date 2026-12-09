@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "forecast_id": "CCL-20261209",
-  "target_date": "2026-12-09",
+  "forecast_id": "CCL-20261210",
+  "target_date": "2026-12-10",
   "publication_type": "official_daily_forecast",
-  "published_at_local": "2026-12-09T04:15:09.520757+11:00",
+  "published_at_local": "2026-12-10T04:15:12.495702+11:00",
   "location": "Melbourne, Victoria, Australia",
   "network": "NEM",
   "network_region": "VIC1",
   "model": "GradientBoostingRegressor",
   "random_state": 42,
-  "training_history_start_local": "2026-09-10T03:00:00+10:00",
-  "training_history_end_local": "2026-12-08T23:00:00+11:00",
+  "training_history_start_local": "2026-09-11T03:00:00+10:00",
+  "training_history_end_local": "2026-12-09T23:00:00+11:00",
   "training_observation_rows": 2156,
   "design_rows": 2132,
   "features": [
@@ -26,15 +26,15 @@
     "intensity_lag_24h"
   ],
   "forecast_horizon_hours": 24,
-  "forecast_start_local": "2026-12-09T00:00:00+11:00",
-  "forecast_end_local": "2026-12-10T00:00:00+11:00",
+  "forecast_start_local": "2026-12-10T00:00:00+11:00",
+  "forecast_end_local": "2026-12-11T00:00:00+11:00",
   "backtest_days": 7,
   "backtest": {
     "rows": 169,
-    "mae_g_per_kwh": 34.888,
-    "smape_percent": 6.52,
-    "r2": 0.9382
+    "mae_g_per_kwh": 32.727,
+    "smape_percent": 6.125,
+    "r2": 0.9416
   },
   "archive_action": "created",
-  "archive_file": "/home/ubuntu/cleancharge-state/checkpoints/production-20261208T171500Z.asCPmt/work/data/live/forecasts/archive/2026-12-09.csv"
+  "archive_file": "/home/ubuntu/cleancharge-state/checkpoints/production-20261209T171500Z.e07ZAo/work/data/live/forecasts/archive/2026-12-10.csv"
 }
