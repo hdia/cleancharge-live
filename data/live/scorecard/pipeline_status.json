@@ -1,23 +1,23 @@
 {
   "status": "success",
   "time_standard": "NEM time (UTC+10)",
-  "started_at_local": "2026-12-18T03:15:03.128480+10:00",
+  "started_at_local": "2026-12-18T04:15:03.106834+10:00",
   "today": "2026-12-18",
   "yesterday": "2026-12-17",
   "steps": {
     "history_update": "success",
-    "yesterday_evaluation": "success",
-    "today_publication": "success",
+    "yesterday_evaluation": "already_complete",
+    "today_publication": "already_published",
     "scorecard": "success"
   },
   "data_availability": {
-    "history_file": "/home/ubuntu/cleancharge-state/checkpoints/production-20261217T171500Z.Mn6FSe/work/data/live/vic_intensity_history.csv",
+    "history_file": "/home/ubuntu/cleancharge-state/checkpoints/production-20261217T181500Z.4GJdDx/work/data/live/vic_intensity_history.csv",
     "history_available": true,
-    "latest_observation_nem": "2026-12-18T03:00:00+10:00",
+    "latest_observation_nem": "2026-12-18T04:00:00+10:00",
     "data_lag_minutes": 15.1,
     "previous_day_complete": true,
     "history_rows": 2161
   },
-  "completed_at_local": "2026-12-18T03:16:28.799816+10:00",
-  "duration_seconds": 85.67
+  "completed_at_local": "2026-12-18T04:15:06.702025+10:00",
+  "duration_seconds": 3.6
 }
