@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "generated_at_local": "2026-12-19T09:15:06.648014+11:00",
-  "forecast_count": 148,
+  "generated_at_local": "2026-12-20T04:16:30.222550+11:00",
+  "forecast_count": 149,
   "forecasts": [
     {
       "forecast_id": "CCL-20260711",
@@ -2962,6 +2962,26 @@
       "data_completeness_percent": 100.0,
       "actual_emissions_following_recommendation_kg": 6.571,
       "perfect_hindsight_emissions_kg": 6.571
+    },
+    {
+      "forecast_id": "CCL-20261219",
+      "target_date": "2026-12-19",
+      "grade": "A+",
+      "stars": 5,
+      "decision_quality_label": "Excellent",
+      "carbon_savings_capture_percent": 99.89,
+      "timing_error_hours": 1.0,
+      "window_overlap_percent": 66.67,
+      "exact_window_match": false,
+      "within_one_hour": true,
+      "scientific_mae_g_per_kwh": 56.779,
+      "scientific_rmse_g_per_kwh": 66.825,
+      "scientific_smape_percent": 10.285,
+      "scientific_r2": 0.844,
+      "scientific_bias_g_per_kwh": -3.908,
+      "data_completeness_percent": 100.0,
+      "actual_emissions_following_recommendation_kg": 6.695,
+      "perfect_hindsight_emissions_kg": 6.685
     }
   ]
 }
