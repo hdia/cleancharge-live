@@ -1,58 +1,58 @@
 {
   "status": "success",
-  "generated_at_local": "2026-12-23T09:15:06.522287+11:00",
+  "generated_at_local": "2026-12-24T04:16:30.121055+11:00",
   "location": "Melbourne, Victoria, Australia",
   "network": "NEM",
   "network_region": "VIC1",
   "operational_summary": {
-    "forecasts_published": 153,
-    "forecasts_evaluated": 152,
+    "forecasts_published": 154,
+    "forecasts_evaluated": 153,
     "forecasts_pending_evaluation": 1,
     "first_published_forecast_date": "2026-07-11",
-    "latest_published_forecast_date": "2026-12-23",
+    "latest_published_forecast_date": "2026-12-24",
     "first_evaluated_forecast_date": "2026-07-11",
-    "latest_evaluated_forecast_date": "2026-12-22",
-    "current_streak_days": 20,
+    "latest_evaluated_forecast_date": "2026-12-23",
+    "current_streak_days": 21,
     "longest_streak_days": 34
   },
   "scientific_performance": {
     "mae_g_per_kwh": {
-      "count": 152,
-      "mean": 81.893,
-      "median": 70.207,
+      "count": 153,
+      "mean": 81.974,
+      "median": 70.342,
       "minimum": 25.121,
       "maximum": 281.515
     },
     "rmse_g_per_kwh": {
-      "count": 152,
-      "mean": 97.647,
-      "median": 84.017,
+      "count": 153,
+      "mean": 97.794,
+      "median": 84.266,
       "minimum": 29.96,
       "maximum": 292.764
     },
     "smape_percent": {
-      "count": 152,
-      "mean": 13.687,
-      "median": 11.582,
+      "count": 153,
+      "mean": 13.7,
+      "median": 11.585,
       "minimum": 3.448,
       "maximum": 50.854
     },
     "r2": {
-      "count": 152,
-      "mean": 0.078,
+      "count": 153,
+      "mean": 0.081,
       "median": 0.557,
       "minimum": -10.657,
       "maximum": 0.949
     },
     "bias_g_per_kwh": {
-      "count": 152,
-      "mean": 26.033,
-      "median": 24.666,
+      "count": 153,
+      "mean": 26.329,
+      "median": 26.354,
       "minimum": -174.186,
       "maximum": 281.515
     },
     "data_completeness_percent": {
-      "count": 152,
+      "count": 153,
       "mean": 100.0,
       "median": 100.0,
       "minimum": 100.0,
@@ -61,46 +61,46 @@
   },
   "decision_performance": {
     "carbon_savings_capture_percent": {
-      "count": 152,
-      "mean": 95.55,
-      "median": 98.315,
+      "count": 153,
+      "mean": 95.579,
+      "median": 98.32,
       "minimum": 48.94,
       "maximum": 100.0
     },
     "timing_error_hours": {
-      "count": 152,
-      "mean": 1.566,
+      "count": 153,
+      "mean": 1.556,
       "median": 1.0,
       "minimum": 0.0,
       "maximum": 12.0
     },
     "window_overlap_percent": {
-      "count": 152,
-      "mean": 61.404,
+      "count": 153,
+      "mean": 61.657,
       "median": 66.67,
       "minimum": 0.0,
       "maximum": 100.0
     },
     "actual_emissions_following_recommendation_kg": {
-      "count": 152,
-      "mean": 9.39,
-      "median": 9.03,
+      "count": 153,
+      "mean": 9.382,
+      "median": 9.022,
       "minimum": 5.428,
       "maximum": 15.573
     },
     "perfect_hindsight_emissions_kg": {
-      "count": 152,
-      "mean": 9.122,
-      "median": 8.75,
+      "count": 153,
+      "mean": 9.115,
+      "median": 8.731,
       "minimum": 5.428,
       "maximum": 14.524
     },
-    "exact_window_match_percent": 28.95,
-    "within_one_hour_percent": 69.74,
-    "average_stars": 4.743,
+    "exact_window_match_percent": 29.41,
+    "within_one_hour_percent": 69.93,
+    "average_stars": 4.745,
     "grade_distribution": {
       "A": 28,
-      "A+": 95,
+      "A+": 96,
       "B": 22,
       "C": 4,
       "D": 3
