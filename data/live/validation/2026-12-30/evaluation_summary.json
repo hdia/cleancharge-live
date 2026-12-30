@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "forecast_id": "CCL-20261230",
+  "target_date": "2026-12-30",
+  "evaluation_window_hours": 3,
+  "window_overlap_hours": 2.0,
+  "grade": "A+",
+  "stars": 5,
+  "decision_quality_label": "Excellent",
+  "carbon_savings_capture_percent": 99.33,
+  "timing_error_hours": 1.0,
+  "window_overlap_percent": 66.67,
+  "exact_window_match": false,
+  "within_one_hour": true,
+  "actual_emissions_following_recommendation_kg": 6.343,
+  "perfect_hindsight_emissions_kg": 6.293,
+  "scientific_mae_g_per_kwh": 34.264,
+  "scientific_rmse_g_per_kwh": 42.302,
+  "scientific_smape_percent": 8.204,
+  "scientific_r2": 0.8753,
+  "scientific_bias_g_per_kwh": 22.753,
+  "data_completeness_percent": 100.0
+}
