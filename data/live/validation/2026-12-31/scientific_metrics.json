@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "forecast_id": "CCL-20261231",
+  "target_date": "2026-12-31",
+  "evaluation_type": "scientific_accuracy",
+  "expected_hours": 24,
+  "forecast_hours_available": 24,
+  "actual_hours_available": 24,
+  "matched_hours": 24,
+  "data_completeness_percent": 100.0,
+  "mae_g_per_kwh": 52.022,
+  "rmse_g_per_kwh": 58.866,
+  "smape_percent": 9.004,
+  "r2": 0.9105,
+  "mean_error_bias_g_per_kwh": -30.291,
+  "maximum_absolute_error_g_per_kwh": 93.928,
+  "actual_mean_intensity_g_per_kwh": 608.703,
+  "forecast_mean_intensity_g_per_kwh": 578.412,
+  "actual_minimum_intensity_g_per_kwh": 374.318,
+  "actual_maximum_intensity_g_per_kwh": 911.149
+}
